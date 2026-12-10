@@ -61,8 +61,8 @@ android {
   }
   buildFeatures {
     compose = true
-    buildConfig = true
-  }
+    buildConfig = true { 
+packaging { jniLibs { keepDebugSymbols += "\*\*/\*" } }
   testOptions { unitTests { isIncludeAndroidResources = true } }
   dependenciesInfo {
     includeInApk = false
